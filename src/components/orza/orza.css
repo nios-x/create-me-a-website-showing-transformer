@@ -5,41 +5,41 @@
    to restyle every orza component; the site's own pages never read these. */
 
 :root {
-	--orza-background: var(--color-background, #050505);
-	--orza-surface: var(--color-card, #0a0a0b);
-	--orza-surface-raised: var(--color-muted, #111113);
-	--orza-surface-overlay: var(--color-card, #18181b);
-	--orza-border: var(--color-border, #1f1f23);
-	--orza-border-strong: color-mix(in srgb, var(--color-border, #1f1f23) 70%, var(--color-foreground, #ededed));
-	--orza-primary: var(--color-foreground, #ededed);
-	--orza-primary-hover: color-mix(in srgb, var(--color-foreground, #ededed) 85%, var(--color-background, #050505));
-	--orza-on-primary: var(--color-background, #050505);
-	--orza-secondary: var(--color-muted-foreground, #a1a1aa);
-	--orza-tertiary: var(--color-muted-foreground, #8a8a93);
-	--orza-flare: var(--color-ring, #ededed);
-	--orza-flare-hover: color-mix(in srgb, var(--color-ring, #ededed) 85%, var(--color-foreground, #ededed));
-	--orza-flare-muted: color-mix(in srgb, var(--color-ring, #ededed) 8%, transparent);
-	--orza-on-flare: var(--color-primary-foreground, #050505);
-	--orza-info: #3b9eff;
-	--orza-success: #2bd67b;
-	--orza-warning: #ffb224;
-	--orza-danger: #ff4d5e;
-	--orza-highlight: rgb(255 255 255 / 0.06);
-	--orza-silk-1: #140a00;
+	--orza-background: var(--color-background, #f8fafc);
+	--orza-surface: var(--color-card, #ffffff);
+	--orza-surface-raised: var(--color-muted, #f1f5f9);
+	--orza-surface-overlay: var(--color-card, #ffffff);
+	--orza-border: var(--color-border, #e2e8f0);
+	--orza-border-strong: color-mix(in srgb, var(--color-border, #e2e8f0) 70%, var(--color-foreground, #0f172a));
+	--orza-primary: var(--color-foreground, #0f172a);
+	--orza-primary-hover: color-mix(in srgb, var(--color-foreground, #0f172a) 85%, var(--color-background, #f8fafc));
+	--orza-on-primary: var(--color-background, #ffffff);
+	--orza-secondary: var(--color-muted-foreground, #64748b);
+	--orza-tertiary: var(--color-muted-foreground, #94a3b8);
+	--orza-flare: var(--color-ring, #0284c7);
+	--orza-flare-hover: color-mix(in srgb, var(--color-ring, #0284c7) 85%, var(--color-foreground, #0f172a));
+	--orza-flare-muted: color-mix(in srgb, var(--color-ring, #0284c7) 8%, transparent);
+	--orza-on-flare: var(--color-primary-foreground, #ffffff);
+	--orza-info: #0284c7;
+	--orza-success: #16a34a;
+	--orza-warning: #d97706;
+	--orza-danger: #dc2626;
+	--orza-highlight: rgb(0 0 0 / 0.04);
+	--orza-silk-1: #fff7ed;
 	--orza-silk-2: #ff6d00;
 	--orza-silk-3: #ffc300;
 	--orza-silk-4: #fff1b8;
-	--orza-aurora-1: #020604;
+	--orza-aurora-1: #f0fdf4;
 	--orza-aurora-2: #0b7a24;
 	--orza-aurora-3: #00a6ff;
 	--orza-aurora-4: #c8f6ff;
-	--orza-sail: var(--color-primary, #ff5417);
-	--orza-on-sail: var(--color-primary-foreground, #0e0a08);
-	--orza-sail-text: color-mix(in srgb, var(--color-primary, #ff5417) 75%, var(--color-foreground, #ededed));
-	--orza-sail-muted: color-mix(in srgb, var(--color-primary, #ff5417) 20%, transparent);
-	--orza-sail-inverse: var(--color-primary, #c53800);
-	--orza-shadow-ambient: rgb(0 0 0 / 0.6);
-	--orza-shadow-deep: rgb(0 0 0 / 0.7);
+	--orza-sail: var(--color-primary, #0284c7);
+	--orza-on-sail: var(--color-primary-foreground, #ffffff);
+	--orza-sail-text: color-mix(in srgb, var(--color-primary, #0284c7) 75%, var(--color-foreground, #0f172a));
+	--orza-sail-muted: color-mix(in srgb, var(--color-primary, #0284c7) 12%, transparent);
+	--orza-sail-inverse: var(--color-primary, #0284c7);
+	--orza-shadow-ambient: rgb(0 0 0 / 0.08);
+	--orza-shadow-deep: rgb(0 0 0 / 0.12);
 	--orza-duration-hover: 150ms;
 	--orza-duration-press: 100ms;
 	--orza-duration-state-change: 200ms;
@@ -47,6 +47,7 @@
 	--orza-duration-exit: 160ms;
 	--orza-duration-reveal: 700ms;
 	--orza-duration-marquee: 40000ms;
+	color-scheme: light;
 }
 
 .dark {
